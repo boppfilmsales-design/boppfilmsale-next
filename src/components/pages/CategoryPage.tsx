@@ -2,9 +2,11 @@ import { CATEGORIES, type CatalogCategory } from "@/data/categories";
 import { productsByCat } from "@/data/catalog";
 import { SITE, UI, type Lang } from "@/content/site";
 import { jsonLdScript } from "@/lib/seo";
+import { IconArrow } from "../Icons";
 import PageHero from "./PageHero";
 import CategorySidebar from "./CategorySidebar";
 import ProductCard from "./ProductCard";
+import { hubProductsByCat } from "@/data/hub";
 import FinalCta from "./FinalCta";
 
 export default function CategoryPage({
@@ -21,6 +23,7 @@ export default function CategoryPage({
   const desc = zh ? category.descZh : category.descEn;
   const uses = (zh ? category.usesZh : category.usesEn).split("·").map((s) => s.trim()).filter(Boolean);
   const products = productsByCat(category.slug);
+  const hubItems = hubProductsByCat(category.slug);
   const path = `${base}/products/${category.slug}`;
 
   const itemList = {
@@ -82,6 +85,42 @@ export default function CategoryPage({
               <div className="subcat-row">
                 <span className="subcat-label">{zh ? "源站子类" : "Source sub-categories"}</span>
                 {category.subcatsZh.slice(0, 12).map((s, i) => <span key={`${s}-${i}`}>{s}</span>)}
+              </div>
+            )}
+
+            {hubItems.length > 0 && (
+              <div className="hub-new">
+                <div className="catalog-toolbar">
+                  <h2>{zh ? "新品 · 总后台发布" : "New arrivals — published from the hub"}</h2>
+                  <span className="count">{hubItems.length}</span>
+                </div>
+                <div className="product-grid">
+                  {hubItems.map((hp) => (
+                    <a className="product-card hub-card" key={hp.slug} href={`${base}/products/hub/${hp.slug}`}>
+                      <div className="product-img">
+                        <div className="aef aef-card">
+                          <div className="aef-stage">
+                            {hp.images[0] ? (
+                              <img src={hp.images[0].card} alt={zh ? hp.title.zh : hp.title.en} width={760} height={570} loading="lazy" decoding="async" />
+                            ) : (
+                              <div className="ph">AEC GROUP</div>
+                            )}
+                            <span className="aef-corner">AEC GROUP · 18919659471</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="product-body">
+                        <span className="cat-tag">{name}</span>
+                        <h3>{zh ? hp.title.zh : hp.title.en}</h3>
+                        {(zh ? hp.subtitle.zh : hp.subtitle.en) ? (
+                          <div className="card-specs"><span>{zh ? hp.subtitle.zh : hp.subtitle.en}</span></div>
+                        ) : null}
+                        <p className="excerpt">{zh ? hp.summary.zh : hp.summary.en}</p>
+                        <span className="more">{u.readMore} <IconArrow size={13} /></span>
+                      </div>
+                    </a>
+                  ))}
+                </div>
               </div>
             )}
 
