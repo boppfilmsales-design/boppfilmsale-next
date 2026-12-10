@@ -69,6 +69,7 @@ def build(pkg, root, light):
 
     docs = hub.document_list(pkg)
     doc_map = {d["fileName"]: d["href"] for d in docs}
+    body_map = hub.body_image_map(pkg, img_dir, "/hub/%s" % slug)
     sections = {}
     for key, block in (pkg.get("sections") or {}).items():
         if not isinstance(block, dict):
@@ -76,7 +77,7 @@ def build(pkg, root, light):
         sections[key] = {}
         for lang in ("en", "zh"):
             piece = block.get(lang) or {}
-            html_text = hub.sanitise_section(piece.get("html", ""), doc_map)
+            html_text = hub.sanitise_section(piece.get("html", ""), doc_map, body_map)
             if html_text:
                 sections[key][lang] = {"title": (piece.get("title") or "").strip(), "html": html_text}
 

@@ -19,3 +19,15 @@
 - 验证：`/en|zh/products/hub/bopp-thermal-laminating-film-matt-glossy-20mic`、
   `/en/products/bopp-film`、`/en/products/bopp-film/pearlized-white-opaque-bopp-film`（老页
   文本逐字不变）、`/hub/...webp`、`/sitemap.xml`（含 2 条 hub URL）全 200。
+
+## 2026-12-10：正文内嵌图（`s01`–`s10` 的 `<img>`）本地化（已推仓、未构建）
+
+- `scripts/hub_sync_lib.py`：新增 `body_image_map()` —— `s01`–`s10` 里 `<img src>` 的东渐媒体
+  地址（`/api/data?media=…`、`/api/media/…`，带不带域名都算）按**原字节**存到
+  `public/hub/<slug>/body-NN.jpg`（页面路径 `/hub/<slug>/body-NN.jpg`），同一次同步里同一个
+  文件只下一次；不套外框、不加水印。失败保留原 `src` 并打 `WARNING`，绝不写空链接。
+- `sanitise_section()` 增加 `img_map` 参数：`<img>` 先摘出、改好 `src` 再放回（此前标签白名单
+  会把对比图整支删掉）。`app/globals.css` 无改动：已有 `img{max-width:100%;height:auto}`。
+- 本地实测（hub 3 `bopp-white-opaque` s01 两张对比图）：2 张 80 029 / 66 010 字节、sha256 与源
+  一致；`hub-products.json` 里 `/api/data?media=` 命中 0；与旧脚本输出逐字段对比只多这 2 个 `<img>`。
+- 未部署：等下次攒批一起构建上线。
