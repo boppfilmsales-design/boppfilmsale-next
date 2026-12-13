@@ -5,8 +5,9 @@ import type { HubProduct } from "@/data/hub";
 import { IconArrow, IconMail, IconShield, IconBox } from "../Icons";
 import HubMedia from "../HubMedia";
 
-const SECTION_ORDER = ["s02", "s04", "s05", "s06", "s07", "s08", "s10"];
+const SECTION_ORDER = ["s01", "s02", "s04", "s05", "s06", "s07", "s08", "s10"];
 const SECTION_TITLES: Record<string, [string, string]> = {
+  s01: ["Product description", "产品说明"],
   s02: ["Structure & material", "材料与膜层结构"],
   s03: ["Technical specification", "技术参数"],
   s04: ["Applications", "应用场景"],
@@ -218,7 +219,7 @@ export default function HubProductPage({ lang, product }: { lang: Lang; product:
               (piece.title || "").replace(/^\d+[.、\s]*/, "") ||
               SECTION_TITLES[key][zh ? 1 : 0];
             return (
-              <details className="hub-sec" key={key} open={key === "s04"}>
+              <details className="hub-sec" key={key} open={key === "s01" || key === "s04"}>
                 <summary>{title}</summary>
                 <div className="hub-sec-body" dangerouslySetInnerHTML={{ __html: piece.html }} />
               </details>

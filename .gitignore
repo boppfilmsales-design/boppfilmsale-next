@@ -9,4 +9,6 @@ npm-debug.log*
 .env*.local
 *.tsbuildinfo
 next-env.d.ts
-.vercel
+.vercelscripts/.hub-cache/
+scripts/__pycache__/
+__pycache__/
