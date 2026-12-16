@@ -1,6 +1,7 @@
 import { CATEGORIES } from "@/data/categories";
 import { SITE, UI, type Lang } from "@/content/site";
 import { jsonLdScript } from "@/lib/seo";
+import { videoObjectLd } from "@/lib/video-meta";
 import type { HubProduct } from "@/data/hub";
 import { IconArrow, IconMail, IconShield, IconBox } from "../Icons";
 import HubMedia from "../HubMedia";
@@ -58,16 +59,7 @@ export default function HubProductPage({ lang, product }: { lang: Lang; product:
         addressCountry: "CN",
       },
     },
-    ...(product.video && product.video.id
-      ? {
-          subjectOf: {
-            "@type": "VideoObject",
-            name: `${name} — product video`,
-            thumbnailUrl: `https://i.ytimg.com/vi/${product.video.id}/hqdefault.jpg`,
-            embedUrl: `https://www.youtube-nocookie.com/embed/${product.video.id}`,
-          },
-        }
-      : {}),
+    ...(videoObjectLd(product.video) ? { subjectOf: videoObjectLd(product.video) } : {}),
   };
 
   const breadcrumb = {

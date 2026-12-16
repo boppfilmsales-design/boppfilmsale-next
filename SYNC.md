@@ -31,3 +31,18 @@
 - 本地实测（hub 3 `bopp-white-opaque` s01 两张对比图）：2 张 80 029 / 66 010 字节、sha256 与源
   一致；`hub-products.json` 里 `/api/data?media=` 命中 0；与旧脚本输出逐字段对比只多这 2 个 `<img>`。
 - 未部署：等下次攒批一起构建上线。
+
+## 2026-12-16：hub 视频结构化数据补齐真实 `uploadDate`/`description`（分支 `fix/structured-data-video-uploaddate`，待她拍板后上线）
+
+- **起因**：Google Search Console 12-16 15:04 对 `boppfilmsale.com` 发通知——视频结构化数据缺
+  `uploadDate`（严重）、缺 `description`（非严重）。线上 `second` 站 hub 新品页的 `subjectOf` 里
+  VideoObject 只有 `name`/`thumbnailUrl`/`embedUrl`，Google 富媒体搜索结果实测报同样的两条。
+- **改动**：新增 `src/lib/video-meta.ts`——从 YouTube watch 页原生 JSON-LD 读回的**真实**元数据
+  （`uploadDate`/`shortDescription`/`lengthSeconds`），`HubProductPage.tsx` 的 `subjectOf` 改由它生成，
+  输出真实 `name`/`description`/`uploadDate`（ISO 8601 带时区）/`duration`/`thumbnailUrl`/`embedUrl`。
+  **硬规则：表里没有的视频 id 不输出 VideoObject**（宁可不报，不编上传日期）。
+- 现存两条视频：`j6MYlstV1p0`（`2026-12-05T06:47:23-08:00`，Thermal Laminating Matt & Glossy 20MIC）、
+  `Yshk2VX2mOg`（`2026-12-08T18:26:53-08:00`，white film synthetic paper PG-108）；新视频发布前先补表。
+- 老产品页与全站其余页面本来没有 `offers`，本次未动；`src/data/catalog.ts` 与文案零改动。
+- 本地验证：`npx tsc --noEmit` 通过；`npm run build` 通过；对 `out/` 全量 988 个 HTML 扫描——
+  3882 个 ld+json 全部可 `JSON.parse`、0 个 Offer、4 个 VideoObject（en/zh × 2 产品）字段齐全。
