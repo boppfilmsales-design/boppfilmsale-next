@@ -31,7 +31,7 @@ import urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
 SITE = "https://www.boppfilmsale.com"
-EXPORT_URL = SITE + "/api/hub/export?brand=aec"
+EXPORT_URL = SITE + "/api/hub/export?brand=aec&images=bare"
 UA = "AEC-hub-sync/1.0 (+https://www.boppfilmsale.com)"
 
 AEC = {
