@@ -1,8 +1,8 @@
 {
   "schema": "aec.hub-site/1",
   "source": "https://www.boppfilmsale.com/api/hub/export?brand=aec&images=bare",
-  "generatedAt": "2026-12-16T16:56:38Z",
-  "count": 22,
+  "generatedAt": "2026-12-17T06:57:41Z",
+  "count": 23,
   "products": [
     {
       "hubId": 1,
@@ -4717,6 +4717,123 @@
         }
       },
       "mainUrl": "https://www.boppfilmsale.com/bopp-cigarette-tear.html",
+      "publishedAt": ""
+    },
+    {
+      "hubId": 31,
+      "slug": "bopp-tobacco-matte",
+      "revision": 5,
+      "hash": "c52f580ad77071a0d2a1a5e98ee991434acba4249faa4f49e3953f413facb5db",
+      "familyCode": "BOPP",
+      "cat": "bopp-film",
+      "title": {
+        "en": "BOPP shrinkage film inserts the tear tape",
+        "zh": "BOPP收缩香烟膜插入拆封拉线"
+      },
+      "subtitle": {
+        "en": "20-25μm",
+        "zh": "20-25μm"
+      },
+      "summary": {
+        "en": "BOPP shrinkage cigarette film insert the tear tape is a BOPP shrinkage film supplied in pre-cut sheets with the tear tape already inserted, manufactured in Hefei, China by a packaging film manufacturer, supplier and exporter. Size: in sheets (not in jumbo rolls or smaller rolls). Package: 1000…",
+        "zh": "BOPP收缩烟膜（插入拉丝线），用于香烟条盒包装。以平张供货（非大卷或小卷），包装：1000张/袋（令），24令/箱。规格：S1：22微米×150×148毫米（37毫米+2毫米拉丝线位+109毫米）；S2：22微米×165×137毫米（43毫米+2毫米+92毫米）；S3：22微米×150×127毫米（37毫米+2毫米+88毫米）；S4：22微米×151×99毫米（29毫米+2毫米+68毫米）；S5：22微米×166×119毫米（43毫米+2毫米+74毫米）。可按客户指定尺寸生…"
+      },
+      "images": [
+        {
+          "src": "/hub/bopp-tobacco-matte/00.webp",
+          "card": "/hub/bopp-tobacco-matte/00-card.webp"
+        },
+        {
+          "src": "/hub/bopp-tobacco-matte/01.webp",
+          "card": "/hub/bopp-tobacco-matte/01-card.webp"
+        },
+        {
+          "src": "/hub/bopp-tobacco-matte/02.webp",
+          "card": "/hub/bopp-tobacco-matte/02-card.webp"
+        },
+        {
+          "src": "/hub/bopp-tobacco-matte/03.webp",
+          "card": "/hub/bopp-tobacco-matte/03-card.webp"
+        },
+        {
+          "src": "/hub/bopp-tobacco-matte/04.webp",
+          "card": "/hub/bopp-tobacco-matte/04-card.webp"
+        },
+        {
+          "src": "/hub/bopp-tobacco-matte/05.webp",
+          "card": "/hub/bopp-tobacco-matte/05-card.webp"
+        }
+      ],
+      "specs": {
+        "en": [],
+        "zh": []
+      },
+      "docs": [
+        {
+          "href": "https://www.boppfilmsale.com/files/tds/pre-cut-transparent-bopp-overwrap-sheets-with-factory-applied-tear-tape/aec/AEC-BOPP-Tear-Tape-Sheet-Inquiry-Checklist-Eastern.pdf?v=ecfbb58d",
+          "fileName": "AEC-BOPP-Tear-Tape-Sheet-Inquiry-Checklist-Eastern.pdf",
+          "display": "AEC-BOPP-Tear-Tape-Sheet-Inquiry-Checklist-Eastern.pdf",
+          "label": "AEC-BOPP-Tear-Tape-Sheet-Inquiry-Checklist-Eastern.pdf",
+          "pages": 0,
+          "source": "hub-4a"
+        },
+        {
+          "href": "https://www.boppfilmsale.com/files/tds/pre-cut-transparent-bopp-overwrap-sheets-with-factory-applied-tear-tape/aec/AEC-BOPP-Shrinkage-Cigarette-Film-Tear-Tape-Sheets-Eastern.pdf?v=585cd2a9",
+          "fileName": "AEC-BOPP-Shrinkage-Cigarette-Film-Tear-Tape-Sheets-Eastern.pdf",
+          "display": "AEC-BOPP-Shrinkage-Cigarette-Film-Tear-Tape-Sheets-Eastern.pdf",
+          "label": "AEC-BOPP-Shrinkage-Cigarette-Film-Tear-Tape-Sheets-Eastern.pdf",
+          "pages": 11,
+          "source": "hub-4a"
+        },
+        {
+          "href": "https://www.boppfilmsale.com/files/tds/pre-cut-transparent-bopp-overwrap-sheets-with-factory-applied-tear-tape/aec/AEC-Pre-Cut-BOPP-Overwrap-Sheets-Tear-Tape-Eastern.pdf?v=8221664a",
+          "fileName": "AEC-Pre-Cut-BOPP-Overwrap-Sheets-Tear-Tape-Eastern.pdf",
+          "display": "AEC-Pre-Cut-BOPP-Overwrap-Sheets-Tear-Tape-Eastern.pdf",
+          "label": "AEC-Pre-Cut-BOPP-Overwrap-Sheets-Tear-Tape-Eastern.pdf",
+          "pages": 15,
+          "source": "hub-4a"
+        },
+        {
+          "href": "https://www.boppfilmsale.com/files/tds/pre-cut-transparent-bopp-overwrap-sheets-with-factory-applied-tear-tape/aec/AEC-BOPP-Shrinkage-Film-Tear-Tape-Sheets-Introduction-TDS-Eastern.pdf?v=978a27a2",
+          "fileName": "AEC-BOPP-Shrinkage-Film-Tear-Tape-Sheets-Introduction-TDS-Eastern.pdf",
+          "display": "AEC-BOPP-Shrinkage-Film-Tear-Tape-Sheets-Introduction-TDS-Eastern.pdf",
+          "label": "AEC-BOPP-Shrinkage-Film-Tear-Tape-Sheets-Introduction-TDS-Eastern.pdf",
+          "pages": 5,
+          "source": "hub-4a"
+        },
+        {
+          "href": "https://www.boppfilmsale.com/files/tds/pre-cut-transparent-bopp-overwrap-sheets-with-factory-applied-tear-tape/aec/AEC-BOPP-Tear-Tape-Sheet-Design-Reference-Eastern.pdf?v=fba61865",
+          "fileName": "AEC-BOPP-Tear-Tape-Sheet-Design-Reference-Eastern.pdf",
+          "display": "AEC-BOPP-Tear-Tape-Sheet-Design-Reference-Eastern.pdf",
+          "label": "AEC-BOPP-Tear-Tape-Sheet-Design-Reference-Eastern.pdf",
+          "pages": 0,
+          "source": "hub-4a"
+        }
+      ],
+      "video": null,
+      "sections": {
+        "s01": {
+          "en": {
+            "title": "Product overview",
+            "html": "<p><strong>BOPP shrinkage cigarette film insert the tear tape</strong> is a BOPP shrinkage film supplied in pre-cut sheets with the tear tape already inserted, manufactured in Hefei, China by a packaging film manufacturer, supplier and exporter.</p>\n<p>Size: in sheets (not in jumbo rolls or smaller rolls). Package: 1000 sheets/bag (ream), 24 reams/carton. Available in 18–25 μm thickness; the standard sheet is S1 — 22 microns × 150 mm × 148 mm (37 mm + (insert) 2 mm tear tape + 109 mm).</p>\n<h3>Key Features</h3>\n<ul><li>High clarity</li><li>High tensile strength for secure carton sealing</li><li>Good adhesion with acrylic or hot-melt adhesive</li><li>Clean, quiet unwinding on high-speed lines</li><li>Moisture resistant and durable</li><li>Printable surface for custom branding</li></ul>\n<h3>Applications</h3>\n<ul><li>Carton sealing and box closing</li><li>Bundling and palletising</li><li>Logistics and e-commerce shipping</li><li>Warehouse and moving packaging</li></ul>\n<h3>Product Details</h3>\n<p>BOPP shrinkage cigarette film insert the tear tape, for tobacco cigarette pack wrapping. Size: in sheets (not in jumbo rolls or smaller rolls). Package: 1000 sheets/bag (ream), 24 reams/carton. Five standard sheet sizes:</p>\n<ol><li>S1 — 22 microns × 150 mm × 148 mm (37 mm + (insert) 2 mm tear tape + 109 mm)</li><li>S2 — 22 microns × 165 mm × 137 mm (43 mm + (insert) 2 mm tear tape + 92 mm)</li><li>S3 — 22 microns × 150 mm × 127 mm (37 mm + (insert) 2 mm tear tape + 88 mm)</li><li>S4 — 22 microns × 151 mm × 99 mm (29 mm + (insert) 2 mm tear tape + 68 mm)</li><li>S5 — 22 microns × 166 mm × 119 mm (43 mm + (insert) 2 mm tear tape + 74 mm)</li></ol>\n<p>BOPP shrinkage cigarette film with tear tape. Any buyer’s nominated size can be manufactured; two normal sizes are set out below for reference.</p>\n<ol><li>Size 170 mm × 120 mm (tear tape locality: 120 mm = 42 mm + tear tape 2.5 mm + 78 mm). Packing: 1000 sheets/bag, 24 bags/carton (24,000 sheets/carton); carton size 38 cm × 29 cm × 19 cm; net weight 11 kg/carton, gross weight 12 kg/carton. Loading: 14 tons/20′FCL, 24.5 tons/40′FCL — 1166 cartons/20′FCL and 2041 cartons/40′FCL.</li><li>Size 289 mm × 345 mm (tear tape locality: 345 mm = 100 mm + tear tape 2.5 mm + 245 mm). Packing: 1000 sheets/bag, 8 bags/carton (8,000 sheets/carton); carton size 38 cm × 32 cm × 22 cm; net weight 17 kg/carton, gross weight 18 kg/carton. Loading: 14 tons/20′FCL, 24.5 tons/40′FCL — 777 cartons/20′FCL and 1361 cartons/40′FCL.</li></ol>\n<p>BOPP tobacco cigarette wrapping film insert self adhesive tear tape for cigarette packets.</p>\n<p>As a professional packaging film manufacturer in China, the factory supplies BOPP shrinkage cigarette film insert the tear tape for carton sealing and box closing. Custom sizes and specifications are available on request. Contact our team for pricing, samples and technical support.</p>"
+          },
+          "zh": {
+            "title": "产品概述",
+            "html": "BOPP收缩烟膜（插入拉丝线），用于香烟条盒包装。以平张供货（非大卷或小卷），包装：1000张/袋（令），24令/箱。规格：S1：22微米×150×148毫米（37毫米+2毫米拉丝线位+109毫米）；S2：22微米×165×137毫米（43毫米+2毫米+92毫米）；S3：22微米×150×127毫米（37毫米+2毫米+88毫米）；S4：22微米×151×99毫米（29毫米+2毫米+68毫米）；S5：22微米×166×119毫米（43毫米+2毫米+74毫米）。可按客户指定尺寸生产，常用规格参考：1）170×120毫米（拉丝线位：42毫米+2.5毫米拉丝线+78毫米），1000张/袋、24袋/箱（24000张/箱），纸箱38×29×19厘米，净重11公斤/箱、毛重12公斤/箱，20尺柜装14吨（1166箱）、40尺柜装24.5吨（2041箱）；2）289×345毫米（拉丝线位：100毫米+2.5毫米+245毫米），1000张/袋、8袋/箱（8000张/箱），纸箱38×32×22厘米，净重17公斤/箱、毛重18公斤/箱，20尺柜装14吨（777箱）、40尺柜装24.5吨（1361箱）。"
+          }
+        },
+        "s10": {
+          "en": {
+            "title": "What to send with your enquiry",
+            "html": "<p>Please send the film type, thickness, roll width, core size, quantity and your destination port. A sample and a written quotation will follow within one working day.</p>"
+          },
+          "zh": {
+            "title": "询价需提供的资料",
+            "html": "<p>请提供膜种、厚度、卷宽、纸芯规格、数量与目的港；样品与书面报价将在一个工作日内回复。</p>"
+          }
+        }
+      },
+      "mainUrl": "https://www.boppfilmsale.com/bopp-tobacco-matte.html",
       "publishedAt": ""
     }
   ]

@@ -46,3 +46,11 @@
 - 老产品页与全站其余页面本来没有 `offers`，本次未动；`src/data/catalog.ts` 与文案零改动。
 - 本地验证：`npx tsc --noEmit` 通过；`npm run build` 通过；对 `out/` 全量 988 个 HTML 扫描——
   3882 个 ld+json 全部可 `JSON.parse`、0 个 Offer、4 个 VideoObject（en/zh × 2 产品）字段齐全。
+
+## 2026-12-17：#76 发布拦截清理后上线（hub 31，23 款 hub 新品）
+
+- 起因：东渐后台 `#76` 发布被亚太侧 `rawLint` 拦下（`descEn` 含 `AEC GROUP` / `Anhui Eastern Communication`）；已在东渐 D1 洗净品牌词与格式，S1–S5 尺寸、包装与装载数据全保留，后台七站发布 revision 5。
+- `python3 scripts/sync-hub.py`（23 款）→ `npm run build`（1018 个 HTML，postbuild 508 个中文页 `lang=zh-CN`）→ `wrangler pages deploy out --project-name boppfilmsale-next --branch main`，生产部署 `49c60343`。
+- 注意：第一次漏了 `--branch main`，Pages 把它当分支预览（`3331f6d2` / 别名 `fix-structured-data-video-up`），自定义域名未生效，已用 `--branch main` 重推。
+- 验证：`/en|zh/products/hub/bopp-tobacco-matte` 均 200，正文含 S1–S5 与 1166/2041、777/1361 箱装载量；`/hub/bopp-tobacco-matte/00.webp` 200；老产品页逐字节未变。
+- 分支说明：本次与 12-16 那批同样提交在 `fix/structured-data-video-uploaddate`（线上已含该 VideoObject 修正）；`main` 仍停在本轮之前，是否把分支并回 `main` 待她定。
