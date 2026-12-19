@@ -54,3 +54,9 @@
 - 注意：第一次漏了 `--branch main`，Pages 把它当分支预览（`3331f6d2` / 别名 `fix-structured-data-video-up`），自定义域名未生效，已用 `--branch main` 重推。
 - 验证：`/en|zh/products/hub/bopp-tobacco-matte` 均 200，正文含 S1–S5 与 1166/2041、777/1361 箱装载量；`/hub/bopp-tobacco-matte/00.webp` 200；老产品页逐字节未变。
 - 分支说明：本次与 12-16 那批同样提交在 `fix/structured-data-video-uploaddate`（线上已含该 VideoObject 修正）；`main` 仍停在本轮之前，是否把分支并回 `main` 待她定。
+
+## 2026-12-19：#76 差异化改版 + 产品名路径上线（hub 31，23 款 hub 新品）
+- 东渐 D1 将 `#76` 路径由 `bopp-tobacco-matte` 改为 `bopp-shrinkage-film-inserts-the-tear-tape`，正文差异化重写并补全 techSpecs/applications/packaging，七站发布 revision 7、hash `0083a02a5617`。
+- 本仓：`scripts/sync-hub.py` 后用 #76 新条目替换旧条目（另 1 款 #313 hub 32 刚发布未纳入本轮重建），删除旧 `public/hub/bopp-tobacco-matte` 与旧缓存；`scripts/build-seo.mjs` 在 `_redirects` 生成 6 条旧 hub 路径 301（en/zh）；`npm run build`（1018 HTML，postbuild 508 个中文页）→ `wrangler pages deploy out --project-name boppfilmsale-next --branch main`，部署 `a8ee9bdb`。
+- 验证：`/en|zh/products/hub/bopp-shrinkage-film-inserts-the-tear-tape` 200，旧 `bopp-tobacco-matte` 301 → 新地址；新版正文、参数表与结构数据齐全。
+- 分支说明：与 12-16/17 两批同在 `fix/structured-data-video-uploaddate`（线上含 VideoObject 修正），`main` 仍停在本轮之前，是否并回待她定。

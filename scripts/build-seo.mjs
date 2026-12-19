@@ -145,6 +145,15 @@ for (const p of products) {
   redirects.push(`/en/products/${p.id} /en${dest} 301`);
   redirects.push(`/zh/products/${p.id} /zh${dest} 301`);
 }
+// 2026-12-19：#76 路径由 bopp-tobacco-matte 改为实际产品名，旧 hub 页 301 到新页
+for (const [oldSlug, newSlug] of [["bopp-tobacco-matte", "bopp-shrinkage-film-inserts-the-tear-tape"]]) {
+  for (const lg of ["en", "zh"]) {
+    const to = `/${lg}/products/hub/${newSlug}`;
+    redirects.push(`/${lg}/products/hub/${oldSlug} ${to} 301`);
+    redirects.push(`/${lg}/products/hub/${oldSlug}/ ${to} 301`);
+    redirects.push(`/${lg}/products/hub/${oldSlug}.html ${to} 301`);
+  }
+}
 redirects.push("");
 fs.writeFileSync(path.join(PUB, "_redirects"), redirects.join("\n"), "utf8");
 
