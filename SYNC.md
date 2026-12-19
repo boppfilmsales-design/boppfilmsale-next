@@ -60,3 +60,10 @@
 - 本仓：`scripts/sync-hub.py` 后用 #76 新条目替换旧条目（另 1 款 #313 hub 32 刚发布未纳入本轮重建），删除旧 `public/hub/bopp-tobacco-matte` 与旧缓存；`scripts/build-seo.mjs` 在 `_redirects` 生成 6 条旧 hub 路径 301（en/zh）；`npm run build`（1018 HTML，postbuild 508 个中文页）→ `wrangler pages deploy out --project-name boppfilmsale-next --branch main`，部署 `a8ee9bdb`。
 - 验证：`/en|zh/products/hub/bopp-shrinkage-film-inserts-the-tear-tape` 200，旧 `bopp-tobacco-matte` 301 → 新地址；新版正文、参数表与结构数据齐全。
 - 分支说明：与 12-16/17 两批同在 `fix/structured-data-video-uploaddate`（线上含 VideoObject 修正），`main` 仍停在本轮之前，是否并回待她定。
+
+## 2026-12-19：#313 #314 #315 整理差异化并上线七站（hub 32/33/36，26 款 hub 新品）
+- 东渐 D1 整理三款（`#313` 双面丙烯酸BOPP涂布膜改产品名路径 `both-side-acrylic-coated-bopp-film-30microns`、family BOPP；`#314` 丙烯酸单面涂布BOPP膜，PDF 沿用 #313 5+5 份；`#315` PE 泡棉胶带母卷和小卷，0 PDF），东渐后台七站发布 hub 32 rev 11 / hub 33 rev 4 / hub 36 rev 4。
+- 本仓：`python3 scripts/sync-hub.py`（26 款）→ `npm run build`（1024 HTML）→ `wrangler pages deploy out --project-name boppfilmsale-next --branch main`，部署 `f4c6eec4`（commit `7133790` + `600cff4`）。
+- `scripts/build-seo.mjs`：`_redirects` 生成 6 条 `both-side-acrlyic-coated-film-30microns` → 新路径 301（en/zh，无 `.html`/`/`/`.html` 三种）；`public/sitemap.xml` 增 6 条 URL。
+- 验证：`/en|zh/products/hub/<3 slugs>` 全 200（#313/#314 各 5 份 ④A PDF，200；#315 0 PDF、6 图）；旧拼写 301 → 新地址。
+- 分支说明：与 12-16/17/19 前批同在 `fix/structured-data-video-uploaddate`（线上含 VideoObject 修正），`main` 仍停在本轮之前，是否并回待她定。
