@@ -146,7 +146,11 @@ for (const p of products) {
   redirects.push(`/zh/products/${p.id} /zh${dest} 301`);
 }
 // 2026-12-19：#76 路径由 bopp-tobacco-matte 改为实际产品名，旧 hub 页 301 到新页
-for (const [oldSlug, newSlug] of [["bopp-tobacco-matte", "bopp-shrinkage-film-inserts-the-tear-tape"]]) {
+for (const [oldSlug, newSlug] of [
+  ["bopp-tobacco-matte", "bopp-shrinkage-film-inserts-the-tear-tape"],
+  // 2026-12-19：#313 旧拼写路径 -> 实际产品名路径
+  ["both-side-acrlyic-coated-film-30microns", "both-side-acrylic-coated-bopp-film-30microns"],
+]) {
   for (const lg of ["en", "zh"]) {
     const to = `/${lg}/products/hub/${newSlug}`;
     redirects.push(`/${lg}/products/hub/${oldSlug} ${to} 301`);
